@@ -1,5 +1,7 @@
 # Economy Intel MCP — by Datakoot
 
+[![datakoot/economy-intel-mcp MCP server](https://glama.ai/mcp/servers/datakoot/economy-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/datakoot/economy-intel-mcp)
+
 Macroeconomic data for AI agents — as MCP tools your agent can call mid-task to ground answers in real GDP, inflation, unemployment and trade figures for any country. No API keys.
 
 ## Tools
